@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Auto Refresher</title>
+  <style>
+    body { font-family: sans-serif; min-width: 280px; padding: 12px; }
+    label { display:block; margin: 8px 0 4px; font-weight: 600; }
+    input[type="number"], input[type="text"], select { width: 100%; padding: 6px; }
+    .row { margin-bottom: 10px; }
+    .hint { color:#666; font-size:12px; }
+    button { margin-top: 10px; width: 100%; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h3>Edge Auto Refresher</h3>
+
+  <div class="row">
+    <label for="mode">Mode</label>
+    <select id="mode">
+      <option value="tabId">Specific Tab ID</option>
+      <option value="urlPattern">URL Pattern</option>
+    </select>
+  </div>
+
+  <div class="row" id="tabIdRow">
+    <label for="tabId">Tab ID</label>
+    <input type="number" id="tabId" placeholder="e.g., 123">
+    <div class="hint">Tip: Click “Pick Current Tab” below to capture the active tab ID.</div>
+    <button id="pickTab">Pick Current Tab</button>
+  </div>
+
+  <div class="row" id="urlPatternRow">
+    <label for="urlPattern">URL Pattern</label>
+    <input type="text" id="urlPattern" placeholder="https://example.com/*">
+    <div class="hint">Supports * and ? wildcards. Example: https://support.yourcompany.com/*</div>
+  </div>
+
+  <div class="row">
+    <label for="intervalMin">Refresh Every (minutes)</label>
+    <input type="number" id="intervalMin" step="0.1" min="0.1" placeholder="1">
+  </div>
+
+  <button id="save">Save Settings</button>
+  <button id="refreshNow">Refresh Now</button>
+
+  popup.js</script>
+</body>
+</html>

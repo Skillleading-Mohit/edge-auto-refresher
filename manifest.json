@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Edge Auto Refresher",
+  "version": "1.0.0",
+  "description": "Refresh a specific tab or tabs matching a URL pattern on a schedule or on demand.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "alarms",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Auto Refresher",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "commands": {
+    "refresh-now": {
+      "description": "Refresh the configured tab(s) immediately",
+      "suggested_key": {
+        "default": "Ctrl+Shift+R",
+        "mac": "Command+Shift+R"
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Auto Refresher Options</title>
+  <style>
+    body { font-family: sans-serif; max-width: 720px; margin: 20px auto; }
+    label { display:block; margin: 12px 0 6px; font-weight: 600; }
+    input, select { width: 100%; padding: 8px; }
+    .hint { color:#666; font-size:12px; }
+    button { margin-top: 12px; padding: 10px 16px; }
+    .row { margin-bottom: 12px; }
+  </style>
+</head>
+<body>
+  <h2>Edge Auto Refresher – Options</h2>
+
+  <div class="row">
+    <label for="mode">Mode</label>
+    <select id="mode">
+      <option value="tabId">Specific Tab ID</option>
+      <option value="urlPattern">URL Pattern</option>
+    </select>
+  </div>
+
+  <div class="row" id="tabIdRow">
+    <label for="tabId">Tab ID</label>
+    <input type="number" id="tabId" placeholder="e.g., 123">
+    <div class="hint">You can also set this from the popup by picking the current tab.</div>
+  </div>
+
+  <div class="row" id="urlPatternRow">
+    <label for="urlPattern">URL Pattern</label>
+    <input type="text" id="urlPattern" placeholder="https://example.com/*">
+    <div class="hint">Wildcards * and ? are supported.</div>
+  </div>
+
+  <div class="row">
+    <label for="intervalMin">Refresh Every (minutes)</label>
+    <input type="number" id="intervalMin" step="0.1" min="0.1" placeholder="1">
+  </div>
+
+  <button id="save">Save</button>
+
+  options.js</script>
+</body>
+</html>
